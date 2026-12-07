@@ -740,7 +740,7 @@
                 <button class="manage-btn delete-btn" onclick="deleteEvent(this)" title="刪除">×</button>
                 <button class="manage-btn edit-btn" onclick="editEvent(this)" title="編輯">✎</button>
             </div></div>
-        <div class="month-section" id="section-may">
+        <div class="month-section collapsed" id="section-may">
             <div class="month-header month-may" onclick="toggleMonth(this)">五月 May</div>
             
             
@@ -864,7 +864,7 @@
                 <button class="manage-btn delete-btn" onclick="deleteEvent(this)" title="刪除">×</button>
                 <button class="manage-btn edit-btn" onclick="editEvent(this)" title="編輯">✎</button>
             </div></div>
-        <div class="month-section" id="section-jun">
+        <div class="month-section collapsed" id="section-jun">
             <div class="month-header month-jun" onclick="toggleMonth(this)">六月 June</div>
             
             
@@ -979,7 +979,7 @@
             </div></div>
 
         <!-- Q3 -->
-        <div class="month-section" id="section-jul">
+        <div class="month-section collapsed" id="section-jul">
             <div class="month-header month-jul" onclick="toggleMonth(this)">七月 July</div>
             
             
@@ -1113,7 +1113,7 @@
                 <button class="manage-btn delete-btn" onclick="deleteEvent(this)" title="刪除">×</button>
                 <button class="manage-btn edit-btn" onclick="editEvent(this)" title="編輯">✎</button>
             </div></div>
-        <div class="month-section" id="section-aug">
+        <div class="month-section collapsed" id="section-aug">
             <div class="month-header month-aug" onclick="toggleMonth(this)">八月 August</div>
             
             
@@ -1224,7 +1224,7 @@
                 <button class="manage-btn delete-btn" onclick="deleteEvent(this)" title="刪除">×</button>
                 <button class="manage-btn edit-btn" onclick="editEvent(this)" title="編輯">✎</button>
             </div></div>
-        <div class="month-section" id="section-sep">
+        <div class="month-section collapsed" id="section-sep">
             <div class="month-header month-sep" onclick="toggleMonth(this)">九月 September</div>
             
             
@@ -1683,9 +1683,6 @@
                 <button class="manage-btn delete-btn" onclick="deleteEvent(this)" title="刪除">×</button>
                 <button class="manage-btn edit-btn" onclick="editEvent(this)" title="編輯">✎</button>
             </div></div>
-    </div>
-
-    <!-- 懸浮按鈕區 -->
         <div class="year-divider">2027 年</div>
         <div class="month-section collapsed" id="section-jan-2027">
             <div class="month-header month-jan" onclick="toggleMonth(this)">一月 January</div>
@@ -2646,6 +2643,9 @@
                 <button class="manage-btn edit-btn" onclick="editEvent(this)" title="編輯">✎</button>
             </div>
         </div>
+    </div>
+
+    <!-- 懸浮按鈕區 -->
     <div class="fab-container">
         <button class="fab-btn btn-save" onclick="downloadHTML()" title="儲存/下載">💾</button>
         <button class="fab-btn btn-toggle-delete" onclick="toggleEditMode()" title="管理模式 (刪除/編輯)">✎</button>
